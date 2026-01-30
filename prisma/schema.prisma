@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Shop {
+  id        Int      @id @default(autoincrement())
+  name      String   // 店名
+  category  String   // ジャンル（和食、ラーメン、カフェ等）
+  rating    Int      @default(3) // 5段階評価
+  memo      String?  // 特徴やおすすめメニュー
+  visitedAt DateTime @default(now()) // 登録日
+}

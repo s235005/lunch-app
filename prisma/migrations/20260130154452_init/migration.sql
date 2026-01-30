@@ -1,0 +1,9 @@
+-- CreateTable
+CREATE TABLE "Shop" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "name" TEXT NOT NULL,
+    "category" TEXT NOT NULL,
+    "rating" INTEGER NOT NULL DEFAULT 3,
+    "memo" TEXT,
+    "visitedAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
